@@ -1,0 +1,13 @@
+Test ID,Test Case,Test Input,Expected Result,Observed Result,Status
+T01,Normal valid input,All fields contain valid values,Record should be accepted,Not tested,Not Tested
+T02,Missing Asset,Asset field is blank,Record should be rejected,Not tested,Not Tested
+T03,Missing Event ID,Event ID is blank,Record should be rejected,Not tested,Not Tested
+T04,Invalid Severity,Severity = Critical123,Invalid severity should be rejected,Not tested,Not Tested
+T05,Missing Severity,Severity field is blank,Record should be rejected or flagged,Not tested,Not Tested
+T06,Invalid Decision,Decision = Unknown,Invalid decision should be rejected,Not tested,Not Tested
+T07,Missing Decision,Decision field is blank,Record should be flagged for review,Not tested,Not Tested
+T08,Invalid Event Type,Event type = Unknown_Event,Invalid event type should be rejected,Not tested,Not Tested
+T09,Missing Service,Service field is blank,Record should be flagged for review,Not tested,Not Tested
+T10,Duplicate Event ID,Same Event ID entered twice,Duplicate record should be detected,Not tested,Not Tested
+T11,Unauthorized Asset Access,Access attempted without permission,Access should be denied,Not tested,Not Tested
+T12,Valid Record After Remediation,Corrected record with all valid fields,Record should be accepted,Not tested,Not Tested
